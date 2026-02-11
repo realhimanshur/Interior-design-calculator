@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState } from "react";
 
 const Phase2 = ({ nextPhase, previousPhase, handleInputChange }) => {
   const [rooms, setRooms] = useState([]);
@@ -17,36 +17,39 @@ const Phase2 = ({ nextPhase, previousPhase, handleInputChange }) => {
   };
 
   return (
-    <form onSubmit={handleSubmit}>
-      <h2>Select the rooms you’d like us to design</h2>
-      <div>
-        <label>
-          <input type="checkbox" value="Living Room" onChange={handleCheckboxChange} />
-          Living Room
-        </label>
+    <form onSubmit={handleSubmit} className="form">
+      <h2 className="section-title">
+        Step 2: Select Rooms to Design
+      </h2>
+
+      <div className="checkbox-grid">
+        {["Living Room", "Bedroom", "Kitchen", "Bathroom"].map((room) => (
+          <label key={room} className="checkbox-card">
+            <input
+              type="checkbox"
+              value={room}
+              onChange={handleCheckboxChange}
+            />
+            <span className="checkbox-text">{room}</span>
+          </label>
+        ))}
       </div>
-      <div>
-        <label>
-          <input type="checkbox" value="Bedroom" onChange={handleCheckboxChange} />
-          Bedroom
-        </label>
+
+      <div className="button-row">
+        <button
+          type="button"
+          onClick={previousPhase}
+          className="secondary"
+        >
+          ← Back
+        </button>
+
+        <button type="submit" className="primary">
+          Next →
+        </button>
       </div>
-      <div>
-        <label>
-          <input type="checkbox" value="Kitchen" onChange={handleCheckboxChange} />
-          Kitchen
-        </label>
-      </div>
-      <div>
-        <label>
-          <input type="checkbox" value="Bathroom" onChange={handleCheckboxChange} />
-          Bathroom
-        </label>
-      </div>
-      <button type="button" onClick={previousPhase}>Back</button>
-      <button type="submit">Next</button>
     </form>
   );
 };
 
-export default Phase2;
+export default Phase2;   

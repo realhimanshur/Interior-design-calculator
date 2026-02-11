@@ -12,7 +12,7 @@
 ================================ */
 body {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  background: linear-gradient(135deg, #667eea, #764ba2);
+  background: linear-gradient(135deg, #2f37a1, #da1c8b);
 }
 
 /* ===============================
@@ -30,7 +30,7 @@ body {
    CARD LAYOUT
 ================================ */
 .card {
-  background: #ffffff;
+  background: #fdfdfd;
   width: 100%;
   max-width: 650px;
   padding: 40px;
@@ -68,8 +68,7 @@ body {
    INPUTS & SELECT
 ================================ */
 .input-field,
-select,
-input {
+select {
   width: 100%;
   padding: 12px;
   border-radius: 10px;
@@ -78,6 +77,7 @@ input {
   margin-bottom: 20px;
   transition: 0.3s;
 }
+
 
 .input-field:focus,
 select:focus,
@@ -92,21 +92,20 @@ input:focus {
 ================================ */
 .checkbox-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
   gap: 12px;
   margin-bottom: 20px;
 }
 
 .checkbox-card {
-  background: #f8f9ff;
-  padding: 12px;
-  border-radius: 12px;
-  cursor: pointer;
-  transition: 0.3s;
   display: flex;
   align-items: center;
-  gap: 8px;
-  border: 1px solid transparent;
+  gap: 12px;
+  background: #f8f9ff;
+  padding: 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  border: 1px solid #e0e0e0;
 }
 
 .checkbox-card:hover {
@@ -115,7 +114,16 @@ input:focus {
 }
 
 .checkbox-card input {
+  width: 18px;
+  height: 18px;
   accent-color: #667eea;
+  cursor: pointer;
+}
+
+.checkbox-text {
+  font-size: 15px;
+  font-weight: 500;
+  color: #333;
 }
 
 /* ===============================
