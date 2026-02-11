@@ -1,0 +1,235 @@
+/* ===============================
+   GLOBAL RESET
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===============================
+   BODY BACKGROUND
+================================ */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* ===============================
+   MAIN CONTAINER
+================================ */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* ===============================
+   CARD LAYOUT
+================================ */
+.card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 650px;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* ===============================
+   TITLES
+================================ */
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 28px;
+  font-weight: 600;
+  color: #333;
+}
+
+.section-title {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #444;
+}
+
+/* ===============================
+   FORM LAYOUT
+================================ */
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===============================
+   INPUTS & SELECT
+================================ */
+.input-field,
+select,
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.input-field:focus,
+select:focus,
+input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 5px rgba(102, 126, 234, 0.4);
+}
+
+/* ===============================
+   CHECKBOX GRID
+================================ */
+.checkbox-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.checkbox-card {
+  background: #f8f9ff;
+  padding: 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid transparent;
+}
+
+.checkbox-card:hover {
+  background: #e6ebff;
+  border-color: #667eea;
+}
+
+.checkbox-card input {
+  accent-color: #667eea;
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+.primary {
+  background: #667eea;
+  color: white;
+}
+
+.primary:hover {
+  background: #5a67d8;
+}
+
+.secondary {
+  background: #eee;
+  color: #333;
+}
+
+.secondary:hover {
+  background: #ddd;
+}
+
+.full-width {
+  width: 100%;
+}
+
+/* Button row (Back / Next alignment) */
+.button-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+/* ===============================
+   RESULT CARD
+================================ */
+.result-card {
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+  background: #f5f7ff;
+  border-radius: 14px;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.price {
+  font-size: 30px;
+  font-weight: 700;
+  color: #667eea;
+  margin: 10px 0;
+}
+
+.note {
+  font-size: 12px;
+  color: #666;
+}
+
+/* ===============================
+   ANIMATION
+================================ */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===============================
+   RESPONSIVE DESIGN
+================================ */
+@media (max-width: 768px) {
+  .card {
+    padding: 30px;
+  }
+
+  .title {
+    font-size: 22px;
+  }
+
+  .price {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 20px;
+  }
+
+  .button-row {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  button {
+    width: 100%;
+  }
+}
